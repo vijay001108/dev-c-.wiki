@@ -1,2 +1,2 @@
 Welcome to the dev-c- wiki!
-my name is vijay i am studying 11 so i am very much interest in learning codeings and i need to creating more softwares and i need to work in microsoft and i am for india so thank you   
+my name is vijay i am studying 11 so i am very much interest in learning codeings and i need to creating more softwares and i need to work in microsoft to gain more knowledge and i am for india so thank you   
